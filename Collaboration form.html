@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<link rel="stylesheet" href="CSS.css/form.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"&gt;>
+    </head>
+    <header>
+        <div class="box1"> <nav>
+            <i class="fas fa-computer">Collaborations</i>           | 
+                  
+                <a href="Lesego profile.html">Home</a> |
+                <a href="About me.html">About me</a>   |
+                <a href="Projects.html">Projects</a>   |
+                <a href="Gallery.html">Gallery</a> |
+                <a href="Contact.html">Contacts</a>
+            
+        </nav>
+    </div>
+
+    </header>
+    
+    <body>
+       <div class="Application">
+       
+        <form action="https://mail.google.com/&quot; method="post">
+             <h2>Application Form</h2>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="text" name="email"><br><br>
+
+            <label for="phone">Phone</label>
+            <input type="phone" id="text" name="phone"><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+          <button type="submit">Submit</button>
+        </form>
+        </div>
+
+        <script>
+//make the send button alert the user that their form has been submitted and send to email address of kabelosamkelo19@gmail.com
+document.querySelector('button').addEventListener('click', function(event) {
+    event.preventDefault(); // Prevent the default form submission behavior
+    alert('Thank you for your interest in collaborating! We will reach out!');
+ 
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const message = document.getElementById('message').value;
+ 
+    const body = `Name: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0APhone: ${encodeURIComponent(phone)}%0AMessage: ${encodeURIComponent(message)}`;
+    const mailtoLink = `lesegomashegwane1@gmail.com?subject=Application%20Form&body=${body}`;
+ 
+    window.location.href = mailtoLink;
+});
+        </script>   
+        
+    <script src="Script.js/validation.js"></script>
+    </body>
+</html>
